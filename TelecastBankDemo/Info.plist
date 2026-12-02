@@ -2,6 +2,12 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>LSExecutableArchitectures</key>
+	<array>
+		<string>i386</string>
+	</array>
 	<key>CFBundleDisplayName</key>
 	<string>Telecast Bank</string>
 	<key>CFBundleIdentifier</key>
