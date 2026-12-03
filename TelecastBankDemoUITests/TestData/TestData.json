@@ -1,0 +1,5 @@
+{
+    "username": "myemail@mail.com",
+    "password": "Welcome123",
+    "expectedMessage": "Login Successful"
+}

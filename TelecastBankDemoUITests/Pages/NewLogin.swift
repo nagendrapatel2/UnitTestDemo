@@ -1,19 +1,12 @@
-//
-//  NewLogin.swift
-//  TelecastBankDemo
-//
-//  Created by NAGENDRA KUMAR PATEL on 03/12/26.
-//
-
 import XCTest
- 
+
 //
 //  NewLogin.swift
 //  TelecastBankDemo
 //
 //  Created by Rakesh Chandra on 27/11/26.
 //
- 
+
 class NewLogin{
     
     let app = XCUIApplication()
@@ -26,6 +19,7 @@ class NewLogin{
     //Constructor
     init(){
         usernameField = app.textFields["login.emailField"]
+//        usernameField = app.textFields["login.emailField"]
         passwordField = app.secureTextFields["login.passwordField"]
         loginBtn = app.buttons["login.signInButton"]
         
@@ -39,6 +33,12 @@ class NewLogin{
         XCTAssertTrue(usernameField.exists)
         clearUserNameTextField()
         usernameField.typeText(username)
+        
+    }
+    
+    func verifyAllElements(){
+        XCTAssertTrue(passwordField.exists)
+        XCTAssertTrue(usernameField.exists)
         
     }
     
@@ -65,4 +65,3 @@ class NewLogin{
         
     }
 }
- 

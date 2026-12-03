@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "2710"
+   LastUpgradeVersion = "1600"
    version = "1.3">
    <BuildAction
       parallelizeBuildables = "YES"
@@ -30,11 +30,10 @@
       shouldUseLaunchSchemeArgsEnv = "YES">
       <Testables>
          <TestableReference
-            skipped = "NO"
-            parallelizable = "YES">
+            skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "8FEFB43930BFF9D2002A75BD"
+               BlueprintIdentifier = "6D16AD2A30B8236A0067268D"
                BuildableName = "TelecastBankDemoUITests.xctest"
                ReferencedContainer = "container:TelecastBankDemo.xcodeproj">
             </BuildableReference>
